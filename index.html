@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Maruti Car Spa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link id="themeStylesheet" rel="stylesheet" href="assets/css/pista-theme.css">
+  <style>
+    .mcs-brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      padding: 2px 0;
+      user-select: none;
+    }
+
+    .mcs-brand-logo-img {
+      height: 40px;
+      width: auto;
+      max-width: 54px;
+      object-fit: contain;
+      border-radius: 6px;
+      mix-blend-mode: screen;
+      filter: contrast(1.15) saturate(1.2);
+      flex-shrink: 0;
+    }
+
+    .mcs-brand-wordmark {
+      display: inline-flex;
+      align-items: baseline;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-weight: 900;
+      font-size: 1.32rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      color: #f59e0b;
+      text-transform: uppercase;
+    }
+
+    .mcs-tilak-u {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 0.92em;
+      height: 0.95em;
+      margin: 0 0.02em;
+      vertical-align: -0.05em;
+    }
+
+    .mcs-tilak-u svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    @media (max-width: 576px) {
+      .mcs-brand-wordmark {
+        font-size: 1.02rem;
+        letter-spacing: 0.02em;
+      }
+      .mcs-brand-logo-img {
+        height: 34px;
+      }
+    }
+  </style>
+</head>
+<body class="theme-user">
+  <nav class="navbar navbar-expand-lg navbar-dark mcs-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand mcs-brand-lockup" href="#home" aria-label="Maruti Car Spa">
+        <img
+          src="assets/images/logo.png"
+          alt="Maruti Car Spa Logo"
+          class="mcs-brand-logo-img"
+        >
+
+        <span class="mcs-brand-wordmark">
+          MAR
+          <span class="mcs-tilak-u" aria-hidden="true">
+            <svg viewBox="0 0 36 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 3H12V24C12 28.5 14.5 31 18 31C21.5 31 24 28.5 24 24V3H32V25C32 33 26.2 37 18 37C9.8 37 4 33 4 25V3Z" fill="#ffffff"/>
+              <path d="M18 1C20.2 10 21.4 18 18 27C14.6 18 15.8 10 18 1Z" fill="#dc2626"/>
+              <circle cx="18" cy="34.2" r="1.7" fill="#0f172a"/>
+            </svg>
+          </span>
+          TI&nbsp;CAR&nbsp;SPA
+        </span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Take Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a class="btn btn-warning btn-sm fw-semibold px-3" href="#admin">Admin</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="appRoot" class="container py-4"></main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="assets/js/router.js"></script>
+</body>
+</html>
