@@ -1,0 +1,28 @@
+<section class="mcs-enter">
+  <div id="heroCarousel" class="carousel slide mb-4" data-bs-ride="carousel" data-bs-interval="2200" data-bs-pause="false">
+    <div id="heroIndicators" class="carousel-indicators"></div>
+    <div id="heroSlides" class="carousel-inner rounded-4 shadow overflow-hidden"></div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div class="d-flex flex-wrap align-items-center gap-2">
+      <h2 class="h4 fw-bold m-0">Before &amp; After Showcase</h2>
+      <div class="btn-group btn-group-sm" role="group" aria-label="Vehicle Filter">
+        <button type="button" class="btn btn-dark active" data-vfilter="All">All</button>
+        <button type="button" class="btn btn-outline-dark" data-vfilter="2 Wheeler">2 Wheelers</button>
+        <button type="button" class="btn btn-outline-dark" data-vfilter="4 Wheeler">4 Wheelers</button>
+      </div>
+    </div>
+    <input id="carSearch" class="form-control form-control-sm" style="max-width:260px" placeholder="Search vehicle / coating...">
+  </div>
+
+  <div id="homeCarsGrid" class="row g-3"></div>
+</section>

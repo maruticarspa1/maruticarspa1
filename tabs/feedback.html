@@ -1,0 +1,31 @@
+<section class="mcs-enter">
+  <h2 class="h4 mb-3 text-center">Share Your Feedback</h2>
+  <form id="feedbackForm" class="pista-card p-4 mcs-center-wrap">
+    <div class="mb-3">
+      <label class="form-label fw-semibold">Name</label>
+      <input name="user_name" class="form-control" placeholder="Your name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label fw-semibold d-block">Rating</label>
+      <input type="hidden" name="rating" id="ratingValue" value="5">
+      <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Star rating">
+        <button type="button" class="star-btn active" data-star="1" aria-label="1 star">★</button>
+        <button type="button" class="star-btn active" data-star="2" aria-label="2 stars">★</button>
+        <button type="button" class="star-btn active" data-star="3" aria-label="3 stars">★</button>
+        <button type="button" class="star-btn active" data-star="4" aria-label="4 stars">★</button>
+        <button type="button" class="star-btn active" data-star="5" aria-label="5 stars">★</button>
+      </div>
+      <div class="small text-muted mt-1" id="ratingLabel">5 / 5 — Excellent</div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label fw-semibold">Comment</label>
+      <textarea name="comment" class="form-control" rows="3" placeholder="Tell us about our service..." required></textarea>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-pista px-5">Submit &amp; View in About Us</button>
+    </div>
+  </form>
+</section>

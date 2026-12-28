@@ -1,0 +1,53 @@
+<section class="mcs-enter">
+  <div id="adminLoginBox" class="admin-card p-4 mx-auto" style="max-width:440px">
+    <h2 class="h4 fw-bold mb-1">Admin Login</h2>
+    <p class="small text-muted mb-3">Sign in with your Supabase Admin account.</p>
+    <form id="adminLoginForm" class="row g-3">
+      <div class="col-12">
+        <label class="form-label">Email</label>
+        <input id="adminEmail" type="email" class="form-control" required>
+      </div>
+      <div class="col-12">
+        <label class="form-label">Password</label>
+        <input id="adminPassword" type="password" class="form-control" required>
+      </div>
+      <div class="col-12">
+        <button class="btn btn-warning w-100 fw-semibold">Login to Admin Studio</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="adminPanel" class="d-none">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+      <h2 class="h4 fw-bold m-0">Admin Studio</h2>
+      <div class="d-flex gap-2">
+        <button id="exportCsvBtn" class="btn btn-sm btn-outline-warning">Export CSV</button>
+        <button id="logoutBtn" class="btn btn-sm btn-outline-danger">Logout</button>
+      </div>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-md-3">
+        <div class="admin-card p-2">
+          <div id="adminTabs" class="nav flex-column nav-pills gap-1">
+            <button class="nav-link active text-start" data-panel="dash">Dashboard</button>
+            <button class="nav-link text-start" data-panel="services">Services &amp; Price</button>
+            <button class="nav-link text-start" data-panel="carousel">Home Carousel</button>
+            <button class="nav-link text-start" data-panel="cars">Before / After Cars</button>
+            <button class="nav-link text-start" data-panel="bookings">Requests (Car/Bike)</button>
+            <button class="nav-link text-start" data-panel="completed">Completed</button>
+            <button class="nav-link text-start" data-panel="contact">Contact Info</button>
+            <button class="nav-link text-start" data-panel="feedback">Feedback (Delete Only)</button>
+            <button class="nav-link text-start" data-panel="drive-car">Drive Car</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-9">
+        <div class="admin-card p-3 p-md-4">
+          <div id="adminContent"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>  

@@ -1,0 +1,53 @@
+<section class="mcs-enter">
+  <h2 class="h4 mb-3 text-center">Take Services</h2>
+
+  <form id="bookingForm" class="pista-card p-4 mcs-center-wrap">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Vehicle Type</label>
+        <select name="vehicle_type" id="vehicleType" class="form-select">
+          <option value="Car">Car</option>
+          <option value="Bike">Bike</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label" id="modelLabel">Car Model</label>
+        <input name="car_name" class="form-control" placeholder="e.g. Brezza / Activa / Classic 350" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Name</label>
+        <input name="user_name" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Mobile</label>
+        <input
+          name="phone"
+          type="tel"
+          class="form-control"
+          maxlength="10"
+          minlength="10"
+          pattern="[0-9]{10}"
+          inputmode="numeric"
+          placeholder="10-digit mobile number"
+          required
+        >
+      </div>
+      <div class="col-12">
+        <label class="form-label">Service & Price</label>
+        <select name="service_choice" id="serviceSelect" class="form-select" required></select>
+        <div class="small text-success mt-1 fw-semibold" id="selectedPriceBadge"></div>
+      </div>
+      <div class="col-12 text-center">
+        <button class="btn btn-pista px-5">Submit Request</button>
+      </div>
+    </div>
+  </form>
+
+  <div id="myBookingsBox" class="pista-card p-4 d-none" style="max-width:780px;margin-inline:auto">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+      <h3 class="h5 m-0">Your Submitted Service Requests</h3>
+      <button class="btn btn-sm btn-outline-success" id="newBookingBtn">+ Book Another Vehicle</button>
+    </div>
+    <div id="myBookingsList"></div>
+  </div>
+</section>
